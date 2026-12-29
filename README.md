@@ -24,3 +24,7 @@ WEATHERSTACK_API_KEY=your_key
 python main.py          # terminal
 streamlit run app.py    # web UI
 ```
+
+## Live demo
+
+[Try the agent](https://langchain-agent-mllyzebexjtjqcacsd6nzd.streamlit.app/)
